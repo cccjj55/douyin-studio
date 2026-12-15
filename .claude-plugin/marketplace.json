@@ -1,0 +1,12 @@
+{
+  "name": "douyin-studio-plugins",
+  "description": "Local Douyin video editing, reply drafting and posting previews.",
+  "owner": {"name": "cccjj55"},
+  "plugins": [
+    {
+      "name": "douyin-studio",
+      "source": "./",
+      "description": "Review Douyin messages and render local portrait videos via MCP."
+    }
+  ]
+}

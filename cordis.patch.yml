@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-douyin-studio
+      name: dsh-douyin-studio
+      inject: [mcpManager]

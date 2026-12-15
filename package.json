@@ -1,0 +1,34 @@
+{
+  "name": "dsh-douyin-studio",
+  "version": "0.1.0",
+  "description": "Douyin Studio for DeepSeek Harness. Review replies, edit local videos and preview publishing plans.",
+  "license": "MIT",
+  "repository": "github:cccjj55/douyin-studio",
+  "type": "module",
+  "main": "./dsh/index.js",
+  "exports": {
+    ".": "./dsh/index.js",
+    "./package.json": "./package.json"
+  },
+  "keywords": ["dsh-plugin", "deepseek-harness", "douyin", "mcp"],
+  "files": [
+    "assets/icon.png",
+    "OPERATOR.md",
+    "cordis.patch.yml",
+    "dsh/index.js",
+    "dsh/README.md",
+    "dsh/plugin.test.js",
+    "server.py",
+    "douyin_adapter.py",
+    "dy_open.py",
+    "dy_media.py"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test dsh/plugin.test.js"
+  }
+}

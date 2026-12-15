@@ -1,0 +1,8 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "douyin-studio",
+  "displayName": "Douyin Studio",
+  "logo": "assets/icon.png",
+  "version": "0.1.0",
+  "description": "Draft Douyin replies, select music and video styles, and render local previews for review."
+}
